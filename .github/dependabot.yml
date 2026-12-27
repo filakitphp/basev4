@@ -34,7 +34,13 @@ updates:
       - dependency-name: jeffersongoncalves/filament-pwa
         versions:
           - '>=3.0'
+      - dependency-name: jeffersongoncalves/filament-security-headers
+        versions:
+          - '>=3.0'
       - dependency-name: jeffersongoncalves/filament-sensible-defaults
+        versions:
+          - '>=3.0'
+      - dependency-name: jeffersongoncalves/filament-user
         versions:
           - '>=3.0'
     groups:
